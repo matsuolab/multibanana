@@ -12,7 +12,7 @@
 
 <p align="center">
     <a href="https://arxiv.org/abs/2511.22989">
-      <img alt="arXiv paper 2511.22989" src="https://img.shields.io/badge/arXiv-2511.22989-b31b1b.svg">
+      <img alt="arXiv paper 2511.22989" src="https://img.shields.io/badge/arXiv-2511.22989-b31b1b.svg?logo=arXiv">
     </a>
     <a href="https://huggingface.co/datasets/kohsei/MultiBanana-Benchmark">
         <img alt="Build" src="https://img.shields.io/badge/🤗 Dataset-MultiBananaBenchmark-yellow.svg">
